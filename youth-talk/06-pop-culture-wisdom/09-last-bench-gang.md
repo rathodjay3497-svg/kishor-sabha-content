@@ -4,6 +4,18 @@
 
 ---
 
+## 😂 Let's Break the Ice
+
+Last bench: where the WiFi of dreams was strong, the teacher's voice was a distant podcast on 0.5x volume, and somebody was ALWAYS drawing a moustache on a freedom fighter in the textbook. 🙋🪑
+
+Be honest — the last bench wasn't a seat, it was a *startup incubator*. Comedy, strategy, risk management (not getting caught), and crisis PR (explaining the empty homework) — all in one period. 😅 Meanwhile the first bench learned to colour inside the lines and ask "sir, will this come in the exam?"
+
+But here's the human-nature trap nobody warns you about: getting underestimated feels comfy, so we start *enjoying* being the chill guy at the back more than we enjoy actually building anything. The costume becomes the cage. 💀
+
+The system wrote you off in class 7. Was the verdict right? Keep reading — there's a plot twist about that back-row seat. 👀
+
+---
+
 ## Why This Matters
 
 Every classroom has it. The first bench — neat, attentive, marked for medals. The middle bench — surviving. The last bench — drawing in margins, whispering jokes, building empires nobody can see yet. Society writes off the last bench gang too quickly. The reality is more interesting: many of the people you'll admire most as adults sat right there. Not because the last bench makes you smart — but because it teaches you something the first bench never has to learn. *How to entertain yourself when nobody is watching you. How to survive being overlooked. How to bet on yourself when no one else will.*
@@ -18,6 +30,8 @@ The Indian education system is built to reward first-benchers — and to quietly
 When nobody expects much from you, you get to build in peace. No spotlight, no pressure, no opinions. The first bench has to perform constantly. The last bench gets to experiment quietly. Use the silence.
 
 The first-bencher has to defend their 98% every term. The last-bencher can quietly take up photography, learn to code, start a YouTube channel, write a novel — with zero family scrutiny. *"He's anyway not studying"* becomes a free ticket to explore. Many of India's most interesting careers were built in that silence — the silence first-benchers don't have.
+
+> 😅 *The first-bencher who scored 99% gets asked "1 mark kahan gaya?" The last-bencher who scored 35% gets a samosa and "chalo pass toh ho gaya." Low expectations are basically a backstage pass to your own life.*
 
 ### 2. Marks Are Not the Only Map
 The kid drawing in the margin might be a future designer. The one cracking jokes might be a future founder. The one quiet in the corner might be a future writer. The scorecard is one map of one terrain. Don't confuse it for the whole world.
@@ -39,17 +53,23 @@ Underestimation is a head start *if* you use it. It becomes a prison if you roma
 
 Watch for the moment your "outsider" identity becomes a costume — when you start *enjoying* being underestimated more than you're enjoying *building*. That moment is dangerous. The point was never to be a permanent rebel. The point was to use the rebel years to build something the front row didn't see coming. Build. Or the seat owns you.
 
+> 🛋️ *There's a difference between "I'm building quietly in the back" and "I've just been vibing in the back since 2017." One is a launchpad. The other is a couch with your name engraved on it. The couch never said "let's chase the dream" either.*
+
 ---
 
 ## Real Story
 
 **Walt Disney** was fired from a Missouri newspaper because his editor said he "lacked imagination and had no good ideas." That sentence is now on the wall of design schools. Disney went on to create Mickey Mouse, Disneyland, and a company that has shaped childhood for a hundred years. He was, in every classroom, the kid in the back — the daydreamer, the doodler, the one who didn't fit in the front row. He didn't argue with the seating chart. He just built something so big the front row eventually had to turn around and look.
 
+> 😂 *Imagine being the editor who fired Walt Disney for "no imagination." That guy spent the rest of his life explaining at every party that he's the one who said no to Mickey Mouse. Worst CV bullet point in history.*
+
 ---
 
 ## Second Story: The Boy in the Back Who Built India's Tea Empire
 
 **Dhirubhai Ambani** failed his matriculation. He sold fritters at petrol pumps in Aden, Yemen, before returning to India with almost nothing. No degree. No connections. Every "first bench" person around him thought he'd amount to little. He built Reliance — at one point the largest private enterprise in India. His sons now lead businesses spanning telecom, energy, and retail. The classroom didn't see him coming. He didn't argue with the classroom. He built a parallel one.
+
+> 🫖 *Failed matriculation, sold pakoras at a petrol pump — and ended up owning half the country's data plan. Next time relatives say "padhai nahi karega toh pakode bechega," remind them one pakoda-seller built Reliance. (Then go study anyway. Don't push your luck.)*
 
 ---
 
@@ -63,6 +83,8 @@ The last-bench archetype is deeply embedded in Indian pop culture — but the le
 - **Tier-2 and tier-3 city kids** are routinely underestimated by metro kids and their own families. Many of India's best engineers, civil servants, and founders come from places people couldn't pinpoint on a map. The underestimation was a head start.
 
 The Indian last-bencher's job isn't to wear the identity as pride. It's to use the silence to build, and then walk to the front when it's time.
+
+> 🎬 *Half of India watched* 3 Idiots *and concluded "see, ratta-maarna is useless" while skipping the part where Rancho was the SMARTEST, most curious guy in the room. We took "follow your passion" and quietly deleted the "and outwork everyone" subtitle.*
 
 ---
 

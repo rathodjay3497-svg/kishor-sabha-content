@@ -4,6 +4,16 @@
 
 ---
 
+## 😂 Let's Break the Ice
+
+Raise your hand if you've ever been added to a group project, contributed 90% of the work, and watched someone who attended *one* meeting confidently present it to the class. 🙋 Yeah. We've all been the human Google Drive that gets no credit. 💀
+
+Here's the cosmic joke: the guy carrying drinks in cricket gets ZERO lines in the scorecard, but he's the one the captain trusts with the team's secrets. Meanwhile the star who scored a century forgets the water-boy's name by dinner. 🏏
+
+Our ego HATES this. We're wired to crave the spotlight, the byline, the "well done beta" — so being the unseen support player feels like punishment. Stick around, because there's a plot twist about who actually ends up captain... and it's not who you think. 👀
+
+---
+
 ## Why This Matters
 
 Every cricket team has a twelfth player. He carries the drinks. He fields as a substitute when someone limps off. He doesn't bat. He doesn't bowl. His name doesn't appear in the scorecard. And yet, ask any captain in history, and they'll tell you — a great twelfth player can change the soul of a team. You will spend a lot of your life as the twelfth player. In a group project where someone else gets the credit. On a team where someone else is the star. The question isn't whether you'll be in that role. The question is who you choose to be while you're in it.
@@ -19,10 +29,14 @@ The hundred goes to the batter. But who passed him water at the right over? Who 
 
 For a student: the marksheet shows the topper's 98%. It doesn't show the friend who shared notes when she was absent for a week, the hostel mate who corrected her wrong understanding of a formula at 1 a.m., the brother who silently dropped her tiffin during exam prep. The "achievement" is a network credit being claimed by one person. Don't be naive about whose name appears at the top. But also — don't sulk about it. Just remember who actually built the innings.
 
+> 😅 *The topper thanks "God, parents, and hard work" in the interview. Never the friend who explained integration at midnight while crying about her own backlog. The scorecard has commitment issues with the truth.*
+
 ### 2. Bench Energy Decides Match Energy
 A bitter twelfth player poisons the whole dressing room. A generous one lifts every man on the field. You can't always control your role — but you absolutely control the energy you bring to the role.
 
 The intern with no responsibilities can either complain about being "underused" or be the person who makes the office laugh at lunch, fixes the printer nobody else fixes, remembers everyone's birthday. The first version of the intern gets quietly let go after the internship. The second version gets called back three years later for a full-time offer because someone remembered. Energy is the only weapon a bench player has — and it's stronger than most bats.
+
+> ⚡ *Nobody puts "fixed the office printer and remembered everyone's birthday" on a resume. But that's the guy who gets the call when a position opens. Your vibe is a CV nobody can edit.*
 
 ### 3. The Twelfth Player Today Is Often the Captain Tomorrow
 Roles rotate. Stars get injured. Forms drop. The kid clapping the loudest from the boundary is often the one the captain calls when crisis hits. Earn the slot before you ever play in it.
@@ -45,11 +59,15 @@ Your manager's manager. The professor walking past the canteen. The aunty who ho
 
 **Mahendra Singh Dhoni** in 2004 was carrying drinks for the senior Indian team. Twelfth man. Not even close to being picked for the playing eleven. He didn't sulk. He didn't post angry tweets. He bowled in the nets, kept wickets when nobody was looking, and learned the game from the dugout's angle — where you can see everything. Within four years, that same drink-carrier was lifting the T20 World Cup as Indian captain. The captaincy wasn't a reward. It was a recognition of who he had already been in the dugout.
 
+> 😂 *Imagine being the senior player who once told MS Dhoni "thoda paani lana, bhai." Somewhere that man is watching Dhoni's helicopter shot and quietly deleting that memory from his brain.*
+
 ---
 
 ## Second Story: The Sub Who Won a Champions League
 
 In the 2019 Champions League semi-final, **Divock Origi** was barely a Liverpool starter. Most fans had written him off as a back-up forward. Against Barcelona, he came off the bench and scored twice in the impossible 4-0 comeback. In the final against Tottenham, he scored again. Years on the bench — running, training, never sulking — paid off in ninety minutes of legend. The twelfth player won the trophy the eleven couldn't finish.
+
+> 🦸 *Every fan who tweeted "why is this useless backup even on the team" had to quietly like their own deleted tweet later. The bench guy didn't read the comments. He read the game.*
 
 ---
 
@@ -61,6 +79,8 @@ The twelfth-player role is everywhere in Indian life — we just don't have a wo
 - The **younger sibling** who finishes hostel laundry over the phone while the older one is busy with placements, and never appears in family photographs of "the achiever".
 - The **junior teacher** who corrects 200 answer sheets while the senior teacher takes credit for the class's good results.
 - The **boy in the cricket academy** who bowls in the nets for the senior players for three years before he gets his own match.
+
+You know the one role India has truly perfected? The **"family WhatsApp group" cousin** whose entire career update is delivered by relatives as *"haan woh bhi kuch karta hai"* — sandwiched between three paragraphs about the engineer brother. 📱 That cousin is the country's most underrated twelfth player. Half of India is running on his quietly-ignored contributions.
 
 The lesson isn't that being a twelfth player is unfair. The lesson is that *every* eleven was once a twelve, and the people who carried drinks with dignity are the ones who got their match later.
 

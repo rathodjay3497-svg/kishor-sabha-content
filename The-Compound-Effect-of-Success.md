@@ -47,7 +47,7 @@ Every section closes with 🎯 *The Takeaway* — one quotable line, plus three 
 >
 > Here is the math nobody teaches you in school. If you get one percent better every day for one year, you do not end up three hundred and sixty-five percent better. You end up **thirty-seven times better.** That is not a typo. One-point-zero-one, raised to the power of three hundred and sixty-five, equals 37.78. One percent compounded daily is a thirty-seven-fold transformation in twelve months.
 >
-> But the same math runs in the other direction. One percent *worse* every day for a year leaves you at 0.03 of where you started. Not thirty percent worse. Not even three percent worse. *Three percent of yourself.* Almost nothing.
+> But the same math runs in the other direction. One percent *worse* every day for a year leaves you at 0.03 of where you started. Not thirty percent worse. Not even three percent worse. *Three percent of yourself.* Almost nothing. And the cruel part is that the decline feels easier — it always does, because falling apart requires no equipment and books no appointments.
 >
 > This is the equation that quietly decides most lives. And nobody puts it on the board.
 
@@ -63,7 +63,7 @@ There are three reasons this math is invisible in daily life:
 
 **Second, the downward direction is just as steep.** The same curve that builds wealth from disciplined saving builds debt from disciplined spending. The same curve that builds expertise from daily practice builds atrophy from daily neglect. The asymmetry is not in the math; it is in our attention. We notice decline only after it has already compounded against us.
 
-**Third, the lever points are intuitively dismissible.** Because the daily change is small, it does not *feel* like a lever. A person trying to lose forty pounds will dismiss a single ten-minute walk as too trivial to matter. Mathematically, that ten-minute walk, performed daily, is enormous. Intuition is the wrong instrument for evaluating compound systems.
+**Third, the lever points are intuitively dismissible.** Because the daily change is small, it does not *feel* like a lever. A person trying to lose forty pounds will dismiss a single ten-minute walk as too trivial to matter — and then, having dismissed it, will spend forty minutes researching the ideal walk. Mathematically, that ten-minute walk, performed daily, is enormous. Intuition is the wrong instrument for evaluating compound systems; we are excellent at judging linear systems, and we live, unfortunately, in an exponential one.
 
 The implication is unsettling: you do not need a breakthrough. You do not need a transformation. You do not need a moment of reinvention. You need a one-percent edge, held steady, for longer than feels reasonable.
 
@@ -109,7 +109,7 @@ Three implementation steps:
 >
 > Listen to those two sentences carefully. They sound similar. They are completely different sentences.
 >
-> The first person is a smoker who is *resisting* their identity. Every cigarette they refuse is an act of willpower against themselves. Sooner or later — at a wedding, after a long day, with old friends who light up — the willpower runs out, the identity wins, and the cigarette is back.
+> The first person is a smoker who is *resisting* their identity. Every cigarette they refuse is an act of willpower against themselves. "Trying to quit" is, if you listen closely, a confession dressed as a plan — it announces both the goal and the expected failure in the same breath. Sooner or later — at a wedding, after a long day, with old friends who light up — the willpower runs out, the identity wins, and the cigarette is back.
 >
 > The second person is not resisting anything. They have stopped being a smoker. The refusal isn't a struggle; it's a sentence about who they are. They don't have to *try* not to smoke any more than you have to try not to eat sand.
 >
@@ -173,7 +173,7 @@ Three implementation steps:
 >
 > Your habits work the same way. For weeks, sometimes months, you do the work and you see nothing. The scale doesn't move. The skill doesn't sharpen. The business doesn't grow. You are heating the ice cube from twenty-five degrees, and from the outside it looks like you are doing nothing — because from the outside, you are.
 >
-> This is the moment almost everyone quits. They call it a plateau. It is not a plateau. It is the plateau of *latent potential*, and on the other side of it is the moment everything melts at once. The trees that take five years to break the surface and then grow eighty feet in the next five. The writers who are unknown for a decade and then suddenly everywhere. The businesses that look like overnight successes after seven years of invisible work.
+> This is the moment almost everyone quits. And they tend to quit at the exact moment before the thing would have started working — which, when you think about it, requires an almost impressive sense of timing. They call it a plateau. It is not a plateau. It is the plateau of *latent potential*, and on the other side of it is the moment everything melts at once. The trees that take five years to break the surface and then grow eighty feet in the next five. The writers who are unknown for a decade and then suddenly everywhere. The businesses that look like overnight successes after seven years of invisible work.
 >
 > The work isn't wasted in the plateau. The work *is* the plateau. You are accumulating something — credibility, skill, momentum, capital — that has not yet crossed the threshold where it becomes visible. The day it becomes visible is the day everyone else calls you lucky.
 
@@ -230,7 +230,7 @@ Three implementation steps:
 >
 > Over the next three months, soda sales dropped by 11.4%. Water sales rose by 25.8%. Thousands of choices changed every day, with no willpower required, because the *environment* had quietly placed its thumb on the scale.
 >
-> Here is a fact most self-help books refuse to admit: self-control is a terrible strategy. It works for short bursts and it fails for long campaigns. The people you think have iron willpower do not have iron willpower. They have arranged their environment so they don't need it.
+> Here is a fact most self-help books refuse to admit: self-control is a terrible strategy. It works for short bursts and it fails for long campaigns. The people you think have iron willpower do not have iron willpower. They have a kitchen with no biscuits in it. They have arranged their environment so they don't need the willpower they are so generously credited with.
 >
 > The runner who runs every morning has their shoes by the bed. The reader who reads every night has the phone in another room. The person eating better has no cookies in the house, because the version of them that goes shopping on Saturday is not the same version of them that opens the cabinet at 11pm on Tuesday. They are protecting one self from the other self, by changing the environment they will both walk into.
 >
@@ -242,7 +242,7 @@ The premise that behavior change is a matter of willpower is one of the most exp
 
 Environment design replaces willpower with structure. The principle is straightforward: every behavior has a friction cost — the amount of effort required to start it — and small changes to that friction cost reliably change the behavior. Reducing friction by even a few seconds dramatically increases the probability that a behavior will occur. Increasing friction by even a few seconds dramatically decreases it.
 
-This works because human decision-making is far more responsive to the immediate context than we believe. We think of ourselves as making considered choices. In practice, we mostly do whatever the environment makes easiest, then construct a reason for it afterward.
+This works because human decision-making is far more responsive to the immediate context than we believe. We think of ourselves as making considered choices. In practice, we mostly do whatever the environment makes easiest, then construct a reason for it afterward — and we are remarkably good at the construction, far better than we ever were at the choosing.
 
 There are four levers in environment design:
 
@@ -292,7 +292,7 @@ Three implementation steps:
 >
 > Obvious — the toothbrush is right there, on the sink, every morning, where you cannot miss it. Attractive — minty taste, clean mouth feeling, the reward of feeling fresh. Easy — twenty seconds, no setup, no thought. Satisfying — the immediate sensation of a clean mouth, before any long-term reward has had time to arrive.
 >
-> Now look at flossing. Obvious? Usually buried in a drawer. Attractive? Mildly unpleasant. Easy? Several extra steps and some fiddly hand work. Satisfying? Often the opposite — discomfort, sometimes bleeding gums, no immediate pleasant sensation.
+> Now look at flossing. Obvious? Usually buried in a drawer. Attractive? Mildly unpleasant. Easy? Several extra steps and some fiddly hand work. Satisfying? Often the opposite — discomfort, sometimes bleeding gums, no immediate pleasant sensation. Which is, incidentally, why most of us floss with great conviction for the three days before a dental appointment and not one day after — we are not undisciplined, exactly; we are simply honest about deadlines.
 >
 > Four laws. One habit passes all four. The other fails three out of four. That asymmetry, multiplied over years, decides whether the habit lives or dies.
 >

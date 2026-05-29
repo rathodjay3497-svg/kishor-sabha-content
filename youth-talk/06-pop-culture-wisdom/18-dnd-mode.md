@@ -4,6 +4,18 @@
 
 ---
 
+## 😂 Let's Break the Ice
+
+That little crescent moon icon 🌙 on your phone? Most of us treat it like a forbidden artifact. Touching it feels illegal — like, *"What if the President calls? What if my crush finally replies in this exact 60 minutes?"* 😬
+
+Spoiler: the President is not calling. And your crush has had 8 months. They're fine.
+
+But here's the human-nature truth nobody admits — we leave notifications ON because every buzz whispers *"someone needs you, you matter, you're important."* 🥹 We're not addicted to our phones. We're addicted to feeling *needed*. The phone just happens to be the dealer.
+
+So what happens to a person who finally turns the moon ON and dares to disappear for one hour? Let's find out — and yes, the family group survives. 👀
+
+---
+
 ## Why This Matters
 
 The little crescent moon icon at the top of your screen is the most under-used button on your phone. Most people are afraid of it. *What if someone needs me? What if I miss something? What if they think I'm ignoring them?* And so the phone stays open all day, every ping a tiny earthquake, your attention shredded by a thousand small interruptions you didn't sign up for. DND mode isn't about being unreachable. It's about being *reachable to yourself*. The version of you who has goals, plans, dreams — that person also leaves voicemails. You've been letting them go to voicemail for years.
@@ -18,6 +30,8 @@ For Indian young people, this is doubly hard. We live in a culture of *unboundar
 The buzz in your pocket says: *"Whatever you were doing? Stop. Pay attention to me instead."* You wouldn't let a stranger walk into your room and do that. But your phone does it 137 times a day, and you call it normal.
 
 Every Instagram ping, every "Good Morning" forward, every meme drop in the family group, every breaking-news alert is somebody else's priority masquerading as yours. You did not consent to 137 interruptions today. The default has been quietly set, and you have been agreeing to it for years.
+
+> 😅 *Imagine a stranger walked into your room 137 times a day yelling "LOOK AT THIS!" — you'd call the police. But when your phone does it, you call it "staying connected" and you thank it by charging it overnight.*
 
 ### 2. DND Is a Boundary, Not an Insult
 Real friends do not collapse because you didn't reply for two hours. Real opportunities do not vanish because you took a focused morning. The people and chances worth your life will wait an afternoon. The ones that won't were never worth interrupting yourself for.
@@ -39,11 +53,15 @@ We keep notifications on partly because *being interrupted* feels like *being ne
 
 The middle-class Indian disease — answering work emails at 11 p.m. to prove dedication. The "indispensable" friend who never says no. The constantly-available son who answers every parental call mid-meeting. None of this is service. All of it is identity-purchasing. DND forces you to find self-worth outside of being needed. Uncomfortable. Necessary.
 
+> 🔔 *Replying to the boss's WhatsApp at 11:47 p.m. with "Sure sir, on it!" doesn't make you dedicated. It makes you the human equivalent of a 24/7 chaiwala who never sleeps — except the chaiwala at least gets paid per cup.*
+
 ---
 
 ## Real Story
 
 **Haruki Murakami**, the celebrated Japanese novelist, runs an almost monastic schedule. He writes from 4 a.m. to 10 a.m. — phone off, no email, no visitors, no exceptions. Then he runs ten kilometres. Then he reads. Then he sleeps by 9 p.m. He's been doing this for forty years. Friends complain. Editors complain. He doesn't budge. *"When I'm in writing mode for a novel, I get up at four in the morning and work for five to six hours. I keep this routine every day. The repetition itself becomes the important thing."* The world calls him a genius. The truth is simpler — he just has the courage to keep DND on while everyone else is taking calls.
+
+> 😂 *Murakami's editor: "Sir, urgent!" Murakami: 🌙. The man wrote a global bestseller by mastering the one skill we fear most — leaving someone on "delivered." Be the unbothered moon.*
 
 ---
 
@@ -57,6 +75,8 @@ The middle-class Indian disease — answering work emails at 11 p.m. to prove de
 
 **Bill Watterson**, creator of *Calvin and Hobbes*, refused to license his characters for merchandise — no T-shirts, no plushies, no Hollywood film. Studios called for years. He didn't pick up. He walked away from hundreds of millions of dollars to protect the soul of his strip. Then, at the height of his fame, he retired completely and disappeared from public life. Permanent DND. His work is still considered some of the finest cartooning ever made. He guarded silence the way most people guard fame — and the silence is exactly why the work has lasted.
 
+> 💸 *Watterson said no to hundreds of millions of dollars by simply... not picking up. Meanwhile we can't ignore a "u up?" text. Different leagues entirely.*
+
 ---
 
 ## 🇮🇳 Indian Reality Check
@@ -64,6 +84,8 @@ The middle-class Indian disease — answering work emails at 11 p.m. to prove de
 DND is *culturally* radical in India. Here's what makes it so hard for us:
 
 - **Joint family expectations** — phone unanswered for 30 minutes triggers calls from your mother, then your father, then your aunt, then your sister. Each one increasingly alarmed.
+
+> 📞 *Miss two calls from an Indian mom and by call number three the family assumes you've been kidnapped, fallen in love, OR joined a gang. There is no in-between. "Beta tu zinda hai?" — sir, I went to the bathroom.*
 - **Office WhatsApp culture** — *"Indian work hours"* means 9 a.m. to 11 p.m. seven days a week, and being unreachable is treated as career-limiting.
 - **The student WhatsApp groups** — class group, hostel group, project group, friends group, family group — all expect immediate reply. Going silent for 4 hours = social punishment.
 - **Marriage / dating expectations** — partners often consider 2-hour silence "ignoring" rather than "focusing." A relationship without DND-respect drains both people.

@@ -57,7 +57,7 @@
 
 **Image prompt:** *A close-up of plain white flour being sifted by hand onto a wooden surface, soft flour dust floating in a warm beam of kitchen light, simple and humble yet beautiful, macro photography, cinematic, 16:9.*
 
-**Speaker notes:** "Mehnat recipe no sauथी *boring* ingredient chhe. E flour jevu chhe — saav plain, dusty, koi excitement nahi. Koi Instagram par flour no photo nathi muktu. Pan satya e chhe — lot vagar cake banej nahi. Je pan mota kaam thaya chhe duniya ma, neeche lot — etle mehnat — chhe j."
+**Speaker notes:** "Mehnat recipe no sauथी *boring* ingredient chhe. E flour jevu chhe — saav plain, dusty, koi excitement nahi. Koi Instagram par flour no photo nathi muktu. Photo to chocolate ane cream no muke chhe — pan andar to lot j chhe ne! Aapne badha-ne result no selfie joiye chhe, pan lot ne haath laagvo nathi gamtu. Pan satya e chhe — lot vagar cake banej nahi. Je pan mota kaam thaya chhe duniya ma, neeche lot — etle mehnat — chhe j."
 
 ---
 ### Slide 5 — "Rahul ane 14 Highlighters"
@@ -69,7 +69,7 @@
 
 **Image prompt:** *A messy student desk overflowing with brand-new colorful highlighters, glossy notebooks, and a beautifully decorated glitter timetable, while a teenage boy sleeps peacefully with his head on the desk, phone showing a "study mode" selfie. Humorous, warm lighting, detailed, 16:9.*
 
-**Speaker notes:** "Maro dost Rahul — eने top karvu hatu. To eने shu karyu? 14 rangbe-rangi highlighter laidha. 3 navi notebook. Glitter pen thi *ekdum sundar* timetable banavyu. Status muki didhu — '#StudyMode'. Ane pachi? 4 kalak ungi gayo, karan ke 'planning bahu thaakavnaru chhe yaar'! Rahul e mehnat ne *decorate* karva ne mehnat *karva* ma confuse kari naakhyu. Eनुं timetable class ma first aavyu. Rahul 38th. Highlighter thi marks nathi aavta, dosto — haath thi aave chhe."
+**Speaker notes:** "Maro dost Rahul — eने top karvu hatu. To eने shu karyu? 14 rangbe-rangi highlighter laidha. 3 navi notebook. Glitter pen thi *ekdum sundar* timetable banavyu. Status muki didhu — '#StudyMode'. Ane pachi? 4 kalak ungi gayo, karan ke 'planning bahu thaakavnaru chhe yaar'! Rahul e mehnat ne *decorate* karva ne mehnat *karva* ma confuse kari naakhyu. Sachu kahu? Aapne badha-ne kaam *karva* karta kaam *jova* ma vadhare maja aave chhe — etle j WhatsApp par '12 baje thi study shuru' lakhi ne, 12 vagye pehla ek-ber friend ni story joi laiye! Eनुं timetable class ma first aavyu. Rahul 38th. Highlighter thi marks nathi aavta, dosto — haath thi aave chhe. Ne jo timetable banાvva thi topper banata hot, to stationery ni dukaan walo to kyaro IAS thai gayo hot!"
 
 ---
 ### Slide 6 — "13 Sikka ane Bija Young Sher"
@@ -93,7 +93,7 @@
 
 **Image prompt:** *A glowing staircase made of open books rising into warm light, a small silhouetted student climbing past a "give up" sign toward the brighter steps above. Symbolic, cinematic, inspiring, warm gold tones, 16:9.*
 
-**Speaker notes:** "To ghar lai jao — Mehnat exciting nathi, pan e vagar kai j nahi. Niyam yaad rakho: jya subject par quit karva mann thay, tya 20 minute *vadhu* karo — e j 31-to-50 chhe. Ane ek log raakho — 'ketla kalak kharekhar kaam karyu', planning na nahi. Ane sauथी moto change: 'motivation aave pachi study karish' nahi — 'study karu, pachi motivation aave chhe'. Pan… ek trap chhe."
+**Speaker notes:** "To ghar lai jao — Mehnat exciting nathi, pan e vagar kai j nahi. Niyam yaad rakho: jya subject par quit karva mann thay, tya 20 minute *vadhu* karo — e j 31-to-50 chhe. Ane ek log raakho — 'ketla kalak kharekhar kaam karyu', planning na nahi. Ane sauथी moto change: 'motivation aave pachi study karish' nahi — 'study karu, pachi motivation aave chhe'. Motivation to last bench no dost chhe, dosto — e kyarey time par nathi aavto! Eनी raah jovi etle 'kaale padhi lais' nu permanent membership levu. Pan… ek trap chhe."
 
 ---
 ---
@@ -110,7 +110,7 @@
 
 **Image prompt:** *A muscular man exhausted in a small wooden rowboat at sunrise, oars in hand, sweat dripping, but the boat is still tied to a dock by a thick rope — he never untied it. Soft golden dawn light over a calm misty lake, cinematic, symbolic, 16:9.*
 
-**Speaker notes:** "Ek manas hodi vai rahyo chhe — bahu strong. Aakhi raat vai chhe, paseeno vahi rahyo chhe, snayu rad_e chhe, atakto nathi. Suraj ugyo. Thaaki gayo pan proud — joyu ke ketlu door aavyo… ane e ekdum tya j chhe jya thi shuru karyu hatu! Aakhi raat pure taakat thi vai, pan… dock ni dori chhodi j na hati. Eनो problem mehnat n'hoto. **Disha** hati. Tame 100 km daudo, ne tame to khovai j jao — jo direction khotu hoy."
+**Speaker notes:** "Ek manas hodi vai rahyo chhe — bahu strong. Aakhi raat vai chhe, paseeno vahi rahyo chhe, snayu rad_e chhe, atakto nathi. Suraj ugyo. Thaaki gayo pan proud — joyu ke ketlu door aavyo… ane e ekdum tya j chhe jya thi shuru karyu hatu! Aakhi raat pure taakat thi vai, pan… dock ni dori chhodi j na hati. Eनो problem mehnat n'hoto. **Disha** hati. Tame 100 km daudo, ne tame to khovai j jao — jo direction khotu hoy. Bilkul Maps vagar Ahmedabad thi nikli ne Surat pahonchva ni asha — full speed, full confidence, pan gaadi reverse ma! Mehnat ni petrol bali gai, ne pahonchya kya? Tya na tya!"
 
 ---
 ### Slide 9 — "Rohan ane Khoto Chapter"
@@ -162,7 +162,7 @@
 
 **Image prompt:** *A diverse group of five teenage friends cooking together in a bright kitchen, laughing, passing ingredients, genuine teamwork and warmth, sunlight streaming through a window, candid cinematic moment, 16:9.*
 
-**Speaker notes:** "Ek vaat che — tame je paanch loko saathe sauthी vadhu samay gaalo cho, tame lagbhag emni average bani jao cho. Sangat ni asar agni jevi chhe — saru kicchen team hoy to khaano swadisht, ne kharab team hoy to aakhi rasoi bagde. Sara dost booster rocket chhe — uchaa lai jaay. Khota dost anchor chhe — neeche kheche. To joi lyo — tamaru kitchen team kevu chhe?"
+**Speaker notes:** "Ek vaat che — tame je paanch loko saathe sauthी vadhu samay gaalo cho, tame lagbhag emni average bani jao cho. Sangat ni asar agni jevi chhe — saru kicchen team hoy to khaano swadisht, ne kharab team hoy to aakhi rasoi bagde. Sara dost booster rocket chhe — uchaa lai jaay. Khota dost anchor chhe — neeche kheche. Ane manas no swabhav evo chhe ke aapne saaru copy karva karta kharab copy jaldi kariye chhe — koi roj read kare to aapne thoडu inspire thaiye, pan koi roj bunk maare to aapne *next day* j eनी saathe canteen ma! Khota dost ni offer kyarey 'kaale thi' nथी hoti — e to ‘aaje j chal yaar’ kahe chhe! To joi lyo — tamaru kitchen team kevu chhe?"
 
 ---
 ### Slide 13 — "Kabir na Notes vs Aman ni Udaarta"
@@ -198,7 +198,7 @@
 
 **Image prompt:** *A warm dinner table being set with many chairs and glowing plates before guests arrive, soft evening light, a feeling of preparation and welcome, cinematic still life, 16:9.*
 
-**Speaker notes:** "To ghar lai jao — tamaru talent tamne notice karave chhe, pan tamari sangat ane attitude nakkी kare chhe ke loko tamara mate keatla darwaaja kholе. Aa week ek concept koi struggling dost ne shikhvado — manjo, tamne j vadhare deep samjaai jashe. Ane roj ek vyakti ne saachu thank you kaho. Notes share karnaro dost bano — tamaru table tame jaroor pado *e pehla* banavi do. Have… char ma thi traण ingredient thai gaya. Pan ek invisible ingredient baaki chhe…"
+**Speaker notes:** "To ghar lai jao — tamaru talent tamne notice karave chhe, pan tamari sangat ane attitude nakkी kare chhe ke loko tamara mate keatla darwaaja kholе. Aa week ek concept koi struggling dost ne shikhvado — manjo, tamne j vadhare deep samjaai jashe. Ane haan — Kabir jeम notes chhupaava ni jarur nathi; jaroor pade tyare 'available' rehjo, nahi to exam pehla tamari notebook par pan 'currently unavailable' nu board lagi jashe! Ane roj ek vyakti ne saachu thank you kaho. Notes share karnaro dost bano — tamaru table tame jaroor pado *e pehla* banavi do. Have… char ma thi traण ingredient thai gaya. Pan ek invisible ingredient baaki chhe…"
 
 ---
 ---
@@ -215,7 +215,7 @@
 
 **Image prompt:** *A softly glowing diya (oil lamp) on a dark surface casting warm light upward, gentle hands cupped around it in a gesture of receiving a blessing, sacred and peaceful atmosphere, subtle golden bokeh, cinematic, 16:9.*
 
-**Speaker notes:** "Chotho ane chhello ingredient — Ashirwad. Aa invisible chhe. Tame ene kharidi na shako, udhaar na lai shako. Pan eना vagar baaki badha ingredients vasi padi jaay. Ashirwad etle — gratitude. Ehsaas ke tame ekla nathi pahonchya. Ane ma-baap, shikshak, ne guru ni duaa — e energy chhe je tamari pachhal chup-chaap kaam kare chhe."
+**Speaker notes:** "Chotho ane chhello ingredient — Ashirwad. Aa invisible chhe. Tame ene kharidi na shako, udhaar na lai shako. Pan eना vagar baaki badha ingredients vasi padi jaay. Ashirwad etle — gratitude. Ehsaas ke tame ekla nathi pahonchya. Manas no swabhav evo chhe ke marks aave to 'mei kari' ne, ne fail thaiye to 'paper j khotu hatu'! Ane jeवा kaam thai jaay ke tarat aapne ma-baap ne bhuli jaiye — bilkul jeम WiFi connect thai jaay pachi router ne koi yaad nथी kartu! Pan e router roj chup-chaap chalu rahe chhe. Ane ma-baap, shikshak, ne guru ni duaa — e energy chhe je tamari pachhal chup-chaap kaam kare chhe."
 
 ---
 ### Slide 17 — "Tiffin, Teacher, ane Maa ni Duaa"
@@ -248,10 +248,11 @@
 - ✅ Roj ek vyakti ne saachu 'thank you' (radical thank-you)
 - ✅ Subhe ek vaat mate krutagyata — gratitude journal
 - ✅ Mota-o na charan sparshi ashirwad lyo — ego nahi, energy chhe
+- 😋 Aaje ghare: "Mummy, tiffin saras hatu!" (extra ladu guaranteed)
 
 **Image prompt:** *A teenager touching the feet of elderly grandparents in a warm sunlit doorway, the elders' hands raised gently in blessing, soft emotional morning light, tender Indian family moment, cinematic, 16:9.*
 
-**Speaker notes:** "Ghar lai jao — jevu malyu chhe te badhu tame ekla nathi kamayu. Roj ek vyakti ne saachu thank you kaho. Roj subhe ek vaat mate krutagyata anubhavo. Ane mota-o na ashirwad lyo — e ego ni vaat nathi, e energy chhe. Jyare tame namo cho, tame nબળા nथी banta — tame vadhu maजboot banoo cho."
+**Speaker notes:** "Ghar lai jao — jevu malyu chhe te badhu tame ekla nathi kamayu. Roj ek vyakti ne saachu thank you kaho. Roj subhe ek vaat mate krutagyata anubhavo. Ane mota-o na ashirwad lyo — e ego ni vaat nathi, e energy chhe. Ek kaam aaje j karjo — ghare jai ne mummy ne kahejo 'tiffin saras hatu' — aakho dabo roj khaali aave chhe pan 'thank you' kyarey nथी jato! Joju, e ek line par mummy itli khush thashe ke kaale tiffin ma ek extra ladu malshe — gratitude no instant return! Jyare tame namo cho, tame nબળા nथी banta — tame vadhu maजboot banoo cho."
 
 ---
 ---
