@@ -12,6 +12,7 @@ Every topic is a short, energetic article (~400–600 words / 3–5 minutes spok
 - Files follow a consistent structure: **Hook → Why It Matters → 3 Core Truths → Real Story → Challenge → Quote → Key Takeaway**.
 - Read them in order, or pick whichever theme matches your audience that day.
 - Want slides? Drop any file into [Marp](https://marp.app/), [Slidev](https://sli.dev/), or any markdown-to-slide tool — the structure converts cleanly.
+- **Bridge files** (like 🎭 *The Bench Talk*) are two-person conversational scripts with presenter notes — perform them between themes to keep a live audience curious and tee up what's next.
 
 ---
 
@@ -25,6 +26,7 @@ The grind, the sweat, the unglamorous work that builds champions.
 - [⚡ Small Effort, Big Results](01-hard-work-and-hustle/03-small-effort-big-results.md) — How effort compounds
 - [🏆 The Power of "Just Do It"](01-hard-work-and-hustle/04-the-power-of-just-do-it.md) — Action over excuses
 - [🎯 Work Smarter, Not Just Harder](01-hard-work-and-hustle/05-work-smarter-not-just-harder.md) — Effort + Strategy
+- [🎭 The Bench Talk](01-hard-work-and-hustle/06-the-bench-talk.md) — Two friends, one big question *(a conversational bridge into the next theme)*
 
 ---
 
@@ -35,6 +37,7 @@ The people around you shape the person you become.
 - [🤝 Real Friends Lift You Up](02-friendship-and-teamwork/02-real-friends-lift-you-up.md) — Spotting genuine friendships
 - [💎 Alone is Lonely, Together is Powerful](02-friendship-and-teamwork/03-alone-is-lonely-together-is-powerful.md) — The strength of friendship
 - [🌟 Your Friends Are Your Mirror](02-friendship-and-teamwork/04-your-friends-are-your-mirror.md) — You become like them
+- [🤝 The Group Chat](02-friendship-and-teamwork/05-the-group-chat.md) — Two friends, one big question *(a conversational bridge into the next theme)*
 
 ---
 
@@ -45,6 +48,7 @@ The boring habits that quietly build extraordinary lives.
 - [📋 Your Routine Is Your Superpower](03-routines-and-discipline/02-your-routine-is-your-superpower.md) — Build unbeatable habits
 - [🛏️ Wake Up, Conquer, Repeat](03-routines-and-discipline/03-wake-up-conquer-repeat.md) — The winning daily recipe
 - [🎪 Chaos vs. Routine: Pick Your Fighter](03-routines-and-discipline/04-chaos-vs-routine-pick-your-fighter.md) — Why structure wins
+- [🌧️ The Rainy Day](03-routines-and-discipline/05-the-rainy-day.md) — Two friends, one big question *(a conversational bridge into the next theme)*
 
 ---
 
@@ -55,6 +59,7 @@ The real struggles every student faces — and how to flip them into fuel.
 - [😰 Pressure Makes You Stronger](04-student-issues-and-challenges/02-pressure-makes-you-stronger.md) — Turning stress into success
 - [🚫 Say No to Drama, Say Yes to Peace](04-student-issues-and-challenges/03-say-no-to-drama-say-yes-to-peace.md) — Managing school conflicts
 - [🔧 When Things Go Wrong, You Go Right](04-student-issues-and-challenges/04-when-things-go-wrong-you-go-right.md) — Problem-solving skills
+- [🌙 The Night Before](04-student-issues-and-challenges/05-the-night-before.md) — Two friends, one big question *(a conversational bridge into the next theme)*
 
 ---
 
@@ -64,11 +69,51 @@ Train your brain like an athlete trains their body.
 - [🧠 Your Brain Is Like a Superhero Muscle](05-memory-power-and-brain-hacks/01-your-brain-is-like-a-superhero-muscle.md) — Train it daily
 - [🎬 Remember Everything: The Ninja Memory Trick](05-memory-power-and-brain-hacks/02-remember-everything-the-ninja-memory-trick.md) — Genius recall techniques
 - [✨ Master Your Mind, Master Your Life](05-memory-power-and-brain-hacks/03-master-your-mind-master-your-life.md) — Memory = Confidence
+- [🚀 The Next Level](05-memory-power-and-brain-hacks/04-the-next-level.md) — The finale bridge *(recaps all 5 themes and teases what's next)*
 
 ---
 
-## 🎯 The One Idea Behind All 20 Topics
+### 🎬 Pop-Culture Wisdom
+Everyday things — cricket, Maggi, memes, app streaks, online shopping — flipped into life lessons. Quick-hit talks, perfect for re-grabbing a fading room.
+
+- [🥟 The Extra Panipuri](06-pop-culture-wisdom/01-the-extra-panipuri.md) — The unrequested extra builds reputations
+- [🏏 The 12th Player](06-pop-culture-wisdom/02-the-12th-player.md) — Winning the dressing room
+- [🍜 Maggi 2 Minutes](06-pop-culture-wisdom/03-maggi-2-minutes.md) — The hidden 40 years behind "instant"
+- [⚽ Penalty Kick](06-pop-culture-wisdom/04-penalty-kick.md) — Nobody can take your shot for you
+- [🛍️ Buy 1 Get 1](06-pop-culture-wisdom/05-buy-1-get-1.md) — One good skill throws in three free
+- [🪢 Tug of War](06-pop-culture-wisdom/06-tug-of-war.md) — Pick a side of the rope
+- [🎮 Cheat Code](06-pop-culture-wisdom/07-cheat-code.md) — Show up, show up
+- [📝 Grace Marks](06-pop-culture-wisdom/08-grace-marks.md) — Be generous with your own pen
+- [🪑 Last Bench Gang](06-pop-culture-wisdom/09-last-bench-gang.md) — The last bench got the imagination
+- [🔍 404: Page Not Found](06-pop-culture-wisdom/10-404-page-not-found.md) — Outgrowing your old self is growth
+- [⏭️ Skip Ad in 5...](06-pop-culture-wisdom/11-skip-ad-in-5.md) — We trained ourselves to hate waiting
+- [🛒 Add to Cart, Never Buy](06-pop-culture-wisdom/12-add-to-cart-never-buy.md) — Dreams aren't a wishlist museum
+- [💾 Storage Full](06-pop-culture-wisdom/13-storage-full.md) — Delete the old to make room for the new
+- [🧀 Extra Cheese](06-pop-culture-wisdom/14-extra-cheese.md) — The extra is why you remember it
+- [🔥 Combo Streak / Snapstreak](06-pop-culture-wisdom/15-combo-streak.md) — Aim that streak energy at your life
+- [🦥 Lazy Genius](06-pop-culture-wisdom/16-lazy-genius.md) — Refuse stupid work, not all work
+- [🪟 One Tab](06-pop-culture-wisdom/17-one-tab.md) — You have 47 open tabs, not a focus problem
+- [🔕 DND Mode](06-pop-culture-wisdom/18-dnd-mode.md) — Keep the appointment with yourself
+- [🛠️ Permanent Beta](06-pop-culture-wisdom/19-permanent-beta.md) — Update yourself like your apps
+- [💬 Prompt Better](06-pop-culture-wisdom/20-prompt-better.md) — Lazy prompts, lazy answers
+- [📱 The Feed](06-pop-culture-wisdom/21-the-feed.md) — Two friends, one big question *(a conversational bridge)*
+
+---
+
+## 🎬 Hosting the Show
+
+New to delivering this? Start here:
+
+- [🎬 The Opening — Before We Begin](00-the-opening.md) — The "Episode 0" script that opens the whole session
+- [🎤 Presenter's Guide](PRESENTER-GUIDE.md) — Run-of-show, timing tables, and how to use the bridge scripts
+- [🎯 Audience-Engagement Toolkit](ENGAGEMENT-TOOLKIT.md) — Icebreakers, energizers, and poll prompts to keep energy high
+
+The **bridge** files (🎭 The Bench Talk, 🤝 The Group Chat, 🌧️ The Rainy Day, 🌙 The Night Before, 🚀 The Next Level, 📱 The Feed) are two-person conversational scripts — perform them between themes to keep a live audience curious and tee up what's next.
+
+---
+
+## 🎯 The One Idea Behind Every Topic
 
 You are not stuck with who you are today. Every habit, friendship, mindset, and routine is something you can *train*. Talent is rented. Hustle, discipline, and the right tribe are owned — and they compound for life.
 
-**Read one topic per day for 20 days. You'll be a different person at the end.**
+**Read one topic a day. By the time you reach the end, you'll be a different person.**

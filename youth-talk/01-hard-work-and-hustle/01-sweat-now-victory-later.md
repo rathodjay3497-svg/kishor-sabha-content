@@ -45,6 +45,22 @@ When Lionel Messi was 13, he was diagnosed with a growth hormone disorder. His f
 
 ---
 
+## 🎭 Myth vs. Reality
+
+We love the word "overnight success" — it lets us believe greatness just *happens* to lucky people. But there's no such thing. Every "overnight" story is really a decade of unseen mornings compressed into one viral clip. You're comparing your behind-the-scenes to someone else's highlight reel, and then wondering why your story looks messier. It's not messier — it's just *honest*.
+
+> 🎬 *Reminder: nobody films the boring part. The 500 failed takes, the bad days, the "why am I even doing this" moments — those got left on the cutting room floor. You're living the footage everyone else deleted.*
+
+---
+
+## 🧠 What Sweat Does to Your Brain
+
+Here's the part they don't tell you: the work isn't just building a result — it's rewiring *you*. Every time you push through resistance, you're physically strengthening the part of your brain that handles discipline, focus, and delayed gratification. Sweat is reps for your willpower. So even on the days the scoreboard doesn't move, your hardest muscle — the one that decides whether you quit — is getting stronger.
+
+> 💪 *Translation: your brain has a "do the hard thing" muscle, and most people leave it on the couch next to them. You? You're at the mental gym. Flex responsibly.*
+
+---
+
 ## Your Challenge
 
 Pick **one thing** this week you've been avoiding because it feels hard. Do it for **30 minutes daily** — no excuses, no breaks for your phone. Notice how different you feel by Sunday night.
