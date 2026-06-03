@@ -24,9 +24,13 @@ The connective tissue. These are short **conversational scripts** — two charac
 | 🌧️ The Rainy Day | Routines → Student Issues | "My routine collapsed the second life got hard." → "Routines are for the storms, not the sunshine." |
 | 🌙 The Night Before | Student Issues → Memory | "I've panicked, I've crammed — now what?" → "Train the brain *before* the night before." |
 | 🚀 The Next Level | Memory → Finale | Recaps all 5 themes and teases what each person does next. |
+| 🤖 The Autopilot | (closes the Systems playbook) | "I keep trying harder and burning out." → "You're already on autopilot — the only question is who wrote the program." |
 
 ### (c) The Pop-Culture Wisdom Quick-Hits
 Short, high-energy bursts pulled from films, cricket, music, memes, and viral moments. They are **not** full talks — they're **energizers and palate-cleansers**. Use them to spike energy, illustrate a point fast, or rescue a fading room. 30–90 seconds each.
+
+### (d) The ⚙️ Systems Over Willpower Playbook
+A **standalone deep-dive theme** (folder `07-systems-over-willpower/`). Its hook is the reframe that lands with *every* reluctant student: *nobody is attracted to hard work — so build a system that runs without it.* Eight topic talks + its own opener (🧭 The Reframe) and closing bridge (🤖 The Autopilot). Deliver it as a self-contained **~45-minute mini-session**, or pull single talks to reinforce **⏰ Theme 3 (Routines & Discipline)** — Theme 3 says routines are *good*; this playbook is the *engineering manual* for building them. Best for older or exam-season crowds who'll sit for the "why willpower fails" depth.
 
 ---
 

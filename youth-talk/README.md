@@ -1,6 +1,6 @@
 # 🎤 Youth Talk — A Presentation for the Next Generation
 
-A motivational presentation series for **teens and young adults (15–20 years old)**, built around 5 core themes and 20 punchy, self-contained topics.
+A motivational presentation series for **teens and young adults (15–20 years old)**, built around 5 core themes, a pop-culture quick-hit set, and a deep-dive systems playbook — dozens of punchy, self-contained topics.
 
 Every topic is a short, energetic article (~400–600 words / 3–5 minutes spoken) — designed to be read aloud, turned into slides, used as study material, or shared as a handout. No fluff. No filler. Just real talk for real students.
 
@@ -100,6 +100,24 @@ Everyday things — cricket, Maggi, memes, app streaks, online shopping — flip
 
 ---
 
+### ⚙️ Systems Over Willpower *(deep-dive playbook)*
+The anti-hard-work reframe: nobody's attracted to the grind, so build systems that make success automatic. A standalone ~45-minute mini-session that expands Theme 3.
+
+- [🧭 The Reframe — You Were Never Lazy](07-systems-over-willpower/00-the-reframe.md) — Why hard work repels us, and the alternative *(the opener for this theme)*
+- [🎭 Motivation Is a Liar](07-systems-over-willpower/01-motivation-is-a-liar.md) — Design beats discipline
+- [🚪 The Two-Minute Door](07-systems-over-willpower/02-the-two-minute-door.md) — Make starting so easy you can't say no
+- [🔗 Habit Stacking](07-systems-over-willpower/03-habit-stacking.md) — Glue the new habit onto one you already have
+- [🏠 Design Your Environment](07-systems-over-willpower/04-design-your-environment.md) — Make the good thing easy, the bad thing hard
+- [🧩 Systems Over Goals](07-systems-over-willpower/05-systems-over-goals.md) — You fall to the level of your systems
+- [📊 Make It Visible](07-systems-over-willpower/06-make-it-visible.md) — What gets measured gets done
+- [🍫 Make It Satisfying](07-systems-over-willpower/07-make-it-satisfying.md) — Bribe your brain in the moment
+- [🎋 Slow, Then Sudden](07-systems-over-willpower/08-slow-then-sudden.md) — Why the system feels useless right up until it explodes
+- [🤖 The Autopilot](07-systems-over-willpower/09-the-autopilot.md) — Two friends, one big question *(a conversational bridge that closes the theme)*
+
+> 📖 Full theme index & delivery notes: [Systems Over Willpower — README](07-systems-over-willpower/README.md)
+
+---
+
 ## 🎬 Hosting the Show
 
 New to delivering this? Start here:
@@ -108,7 +126,7 @@ New to delivering this? Start here:
 - [🎤 Presenter's Guide](PRESENTER-GUIDE.md) — Run-of-show, timing tables, and how to use the bridge scripts
 - [🎯 Audience-Engagement Toolkit](ENGAGEMENT-TOOLKIT.md) — Icebreakers, energizers, and poll prompts to keep energy high
 
-The **bridge** files (🎭 The Bench Talk, 🤝 The Group Chat, 🌧️ The Rainy Day, 🌙 The Night Before, 🚀 The Next Level, 📱 The Feed) are two-person conversational scripts — perform them between themes to keep a live audience curious and tee up what's next.
+The **bridge** files (🎭 The Bench Talk, 🤝 The Group Chat, 🌧️ The Rainy Day, 🌙 The Night Before, 🚀 The Next Level, 📱 The Feed, 🤖 The Autopilot) are two-person conversational scripts — perform them between themes to keep a live audience curious and tee up what's next.
 
 ---
 
