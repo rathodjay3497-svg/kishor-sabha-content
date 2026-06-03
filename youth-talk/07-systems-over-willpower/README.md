@@ -34,7 +34,8 @@ Start with the reframe, then build the machine one lever at a time.
 - [📊 Make It Visible](06-make-it-visible.md) — What gets measured gets done. Build a scoreboard.
 - [🍫 Make It Satisfying](07-make-it-satisfying.md) — Bribe your brain in the moment, because the reward is far away
 - [🎋 Slow, Then Sudden](08-slow-then-sudden.md) — Why the system feels useless right up until it explodes
-- [🤖 The Autopilot](09-the-autopilot.md) — Two friends, one big question *(a conversational bridge that closes the theme)*
+- [🏗️ Foundation First](09-foundation-first.md) — Build deeper before you build higher; the unseen base carries the long road
+- [🤖 The Autopilot](10-the-autopilot.md) — Two friends, one big question *(a conversational bridge that closes the theme)*
 
 ---
 

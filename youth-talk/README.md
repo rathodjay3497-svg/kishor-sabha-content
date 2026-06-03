@@ -38,6 +38,7 @@ The people around you shape the person you become.
 - [💎 Alone is Lonely, Together is Powerful](02-friendship-and-teamwork/03-alone-is-lonely-together-is-powerful.md) — The strength of friendship
 - [🌟 Your Friends Are Your Mirror](02-friendship-and-teamwork/04-your-friends-are-your-mirror.md) — You become like them
 - [🤝 The Group Chat](02-friendship-and-teamwork/05-the-group-chat.md) — Two friends, one big question *(a conversational bridge into the next theme)*
+- [🧑‍🏫 The Friend Who Teaches](02-friendship-and-teamwork/06-friends-who-teach.md) — Peers teach you better than teachers — learn out loud, teach to remember
 
 ---
 
@@ -112,7 +113,8 @@ The anti-hard-work reframe: nobody's attracted to the grind, so build systems th
 - [📊 Make It Visible](07-systems-over-willpower/06-make-it-visible.md) — What gets measured gets done
 - [🍫 Make It Satisfying](07-systems-over-willpower/07-make-it-satisfying.md) — Bribe your brain in the moment
 - [🎋 Slow, Then Sudden](07-systems-over-willpower/08-slow-then-sudden.md) — Why the system feels useless right up until it explodes
-- [🤖 The Autopilot](07-systems-over-willpower/09-the-autopilot.md) — Two friends, one big question *(a conversational bridge that closes the theme)*
+- [🏗️ Foundation First](07-systems-over-willpower/09-foundation-first.md) — Build deeper before you build higher; the unseen base carries the long road
+- [🤖 The Autopilot](07-systems-over-willpower/10-the-autopilot.md) — Two friends, one big question *(a conversational bridge that closes the theme)*
 
 > 📖 Full theme index & delivery notes: [Systems Over Willpower — README](07-systems-over-willpower/README.md)
 
