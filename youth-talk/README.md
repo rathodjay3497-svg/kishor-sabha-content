@@ -120,6 +120,45 @@ The anti-hard-work reframe: nobody's attracted to the grind, so build systems th
 
 ---
 
+## 🌌 Deep-Dive Themes *(for ages 20–30)*
+
+Three reflective, slightly more grown-up themes — **motivation + spiritual + morals** — for a young-adult room (20–30). Each subtopic ships as **three separate files**: `speech.md` (the talk), `examples.md` (🇮🇳 India + 🌍 international story bank to pick from), and `presentation.md` (a slide-by-slide deck). Deliver a whole theme as a mini-arc, or pull single talks.
+
+### 🪟 Escape (Window) — Break Out of the Cage
+The courage to leave what's safe but suffocating. The bars you keep checking are the ones you built.
+
+- [🔓 The Cage Has No Lock](08-escape-window/01-the-cage-has-no-lock/speech.md) — The door was never locked
+- [🌊 Comfort Is Quicksand](08-escape-window/02-comfort-is-quicksand/speech.md) — The zone *is* the trap
+- [😈 The Devil You Know](08-escape-window/03-the-devil-you-know/speech.md) — Familiar misery vs unknown freedom
+- [🪟 Crack the Window First](08-escape-window/04-crack-the-window-first/speech.md) — One small move beats a grand exit
+- [🚪 Fear Is the Doorman](08-escape-window/05-fear-is-the-doorman/speech.md) — Courage walks past fear, doesn't wait for it to leave
+
+> 📖 Full theme index: [Escape (Window) — README](08-escape-window/README.md)
+
+### 🧹 Clear History — Break the Pattern
+Break the inherited cycles and old conditioning. You didn't write the code you're running — but you can rewrite it.
+
+- [💾 You Inherited the Software](09-clear-history/01-you-inherited-the-software/speech.md) — Your "beliefs" were installed, not chosen
+- [🔁 The Loop You Didn't Choose](09-clear-history/02-the-loop-you-didnt-choose/speech.md) — Spotting the repeating cycle
+- [⛓️‍💥 Be the Cycle-Breaker](09-clear-history/03-be-the-cycle-breaker/speech.md) — One person can end a generational pattern
+- [🗑️ Delete, Don't Decorate](09-clear-history/04-delete-dont-decorate/speech.md) — Uninstall the old code, don't cover it
+- [✍️ Write the New Default](09-clear-history/05-write-the-new-default/speech.md) — Set the pattern for those who follow
+
+> 📖 Full theme index: [Clear History — README](09-clear-history/README.md)
+
+### 🔥 Do and Die — Burn the Boats
+Total commitment, no Plan B — about wholehearted resolve, not recklessness. Once you decide, there's no boat to row back in.
+
+- [🪤 The Plan B Trap](10-do-and-die/01-the-plan-b-trap/speech.md) — A backup plan quietly guarantees you'll need it
+- [🔥 Burn the Boats](10-do-and-die/02-burn-the-boats/speech.md) — Commit by removing retreat
+- [✂️ Cut the Rope](10-do-and-die/03-cut-the-rope/speech.md) — Let go of the net keeping you half-in
+- [💯 All-In Beats Almost](10-do-and-die/04-all-in-beats-almost/speech.md) — Half-commitment is the costliest failure
+- [🚪 The Point of No Return](10-do-and-die/05-the-point-of-no-return/speech.md) — Crossing the line changes who you become
+
+> 📖 Full theme index: [Do and Die — README](10-do-and-die/README.md)
+
+---
+
 ## 🎬 Hosting the Show
 
 New to delivering this? Start here:
